@@ -324,3 +324,21 @@ main .section.highlight {
   margin: 0;
   padding: 40px 0;
 }
+
+/* workshop one change background color gray */
+.workshop-one
+{
+  background-color:gray;
+}
+
+/* workshop one change text color red */
+.workshop-one .highlight-color p {
+  color: red;
+}
+
+/* workshop two */
+.appear .separate-section-bg
+{
+  background-color: lightgray;
+  padding: 40px 0;
+}

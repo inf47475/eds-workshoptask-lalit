@@ -37,19 +37,88 @@
   </script>
   <link rel="stylesheet" href="/styles/styles.css">
   <style>
-    main.error {
-      min-height: calc(100vh - var(--nav-height));
-      display: flex;
-      align-items: center;
-    }
+   /* Main Error Page */
+main.error {
+  min-height: calc(100vh - var(--nav-height, 0px));
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px 20px;
+  box-sizing: border-box;
+  background: linear-gradient(135deg, #f8fafc, #e2e8f0);
+}
 
-    main.error .error-number {
-      width: 100%;
-    }
+/* Error Number */
+main.error .error-number {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto 20px;
+}
 
-    main.error .error-number text {
-      font-family: monospace;
-    }
+/* SVG Error Number Text */
+main.error .error-number text {
+  font-family: monospace;
+  font-weight: 800;
+  fill: #e63946;
+}
+
+/* Error Heading */
+main.error h1 {
+  font-size: clamp(28px, 5vw, 44px);
+  font-weight: 700;
+  color: #1e293b;
+  margin: 20px 0;
+}
+
+/* Error Description */
+main.error p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #64748b;
+  max-width: 500px;
+  margin: 0 auto 30px;
+}
+
+/* Back to Home Button */
+main.error a.button,
+main.error a.button:any-link {
+  display: inline-block;
+  padding: 14px 32px;
+  background-color: #2563eb;
+  color: #fff;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+/* Button Hover */
+main.error a.button:hover {
+  background-color: #1d4ed8;
+  transform: translateY(-3px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  main.error {
+    padding: 30px 16px;
+  }
+
+  main.error h1 {
+    font-size: 28px;
+  }
+
+  main.error p {
+    font-size: 16px;
+  }
+
+  main.error .error-number {
+    max-width: 300px;
+  }
+}
   </style>
   <link rel="stylesheet" href="/styles/lazy-styles.css">
 </head>
@@ -61,7 +130,7 @@
       <svg viewBox="1 0 38 18" class="error-number">
         <text x="0" y="17">404</text>
       </svg>
-      <h2 class="error-message">Page Not Found</h2>
+      <h2 class="error-message">Page Not  Found</h2>
       <p class="button-container">
         <a href="/" class="button secondary error-button-home">Go home</a>
       </p>

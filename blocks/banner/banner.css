@@ -1,0 +1,85 @@
+/* Main Banner */
+.banner {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+  background-color: #0057b8;
+  padding: 32px;
+  border-radius: 28px;
+  color: white;
+}
+
+/* Banner Content */
+.banner .banner-content {
+  flex: 1 1 50%;
+  min-width: 0;
+}
+
+/* Heading */
+.banner .banner-content h2 {
+  margin: 0 0 6px;
+  font-size: 36px;
+  font-weight: 700;
+  color: white;
+  line-height: 1.15;
+}
+
+/* Description */
+.banner .banner-content p {
+  margin: 0 0 8px;
+  font-size: 16px;
+  line-height: 1.5;
+  color: #f1f5f9;
+}
+
+/* CTA Button */
+.banner .banner-cta {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: white;
+  color: #0057b8;
+  border-radius: 7px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.banner .banner-cta:hover {
+  background-color: #e2e8f0;
+  color: #003f88;
+}
+
+/* Banner Image */
+.banner .banner-image {
+  flex: 1 1 50%;
+  min-width: 0;
+}
+
+.banner .banner-image img {
+  display: block;
+  width: 100%;
+  height: clamp(180px, 24vw, 280px);
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* Responsive */
+@media (width <= 768px) {
+  .banner {
+    flex-direction: column;
+    gap: 24px;
+    padding: 24px;
+  }
+
+  .banner .banner-content h2 {
+    font-size: 30px;
+  }
+
+  .banner .banner-image {
+    width: 100%;
+  }
+
+  .banner .banner-image img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+}
